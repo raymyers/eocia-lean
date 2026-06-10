@@ -6,6 +6,8 @@ import EociaLean.IR.CVar
 import EociaLean.IR.x86
 import EociaLean.IR.x86Int
 import EociaLean.IR.x86Var
+import EociaLean.Semantics.LTS
+import EociaLean.Semantics.LVarSmallStep
 
 namespace Pass
 
