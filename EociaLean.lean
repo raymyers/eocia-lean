@@ -172,7 +172,7 @@ end Labels
   let prelude := if frameSize = 0 then ∅ else allocate frameSize
   let conclusion := if frameSize = 0 then ∅ else deallocate frameSize
   ⟨ Labels.prelude
-  , Std.RBMap.ofList
+  , Batteries.RBMap.ofList
     [ (Labels.prelude, ⟨prelude.concat (.jmp Labels.main)⟩)
     , (Labels.main, ⟨xs.concat (.jmp Labels.conclusion)⟩)
     , (Labels.conclusion, ⟨conclusion ++ exit⟩)

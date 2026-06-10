@@ -51,7 +51,7 @@ Known caveats in the Chapter 2 pipeline (details in
 ## Requirements
 
 - The Lean toolchain pinned in [`lean-toolchain`](lean-toolchain)
-  (`leanprover/lean4:4.16.0-rc2`). The recommended way to get it is via
+  (`leanprover/lean4:v4.30.0`). The recommended way to get it is via
   [`elan`](https://github.com/leanprover/elan), which reads that file and
   installs the matching toolchain automatically.
 - [`lake`](https://github.com/leanprover/lean4/tree/master/src/lake) (ships with
