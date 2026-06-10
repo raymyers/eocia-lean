@@ -1,7 +1,7 @@
 import Lake
 open Lake DSL
 
-require batteries from git "https://github.com/leanprover-community/batteries" @ "v4.16.0-rc2"
+require batteries from git "https://github.com/leanprover-community/batteries" @ "v4.30.0"
 
 package «eocia-lean» where
   -- add package configuration options here
